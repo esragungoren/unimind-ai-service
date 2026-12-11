@@ -40,6 +40,7 @@ RULES:
 4. Add every piece of work to be done to action_items, including work to be done in class, even if no owner is stated.
 5. In missing_info, list only missing details of tasks, events or decisions that appear in the text. Having no tasks or decisions is not missing information.
 6. Always write the output in clear and neutral English, even if the input is in another language.
+7. If a deadline or due date is stated for a task, include it directly in the task description (e.g., "Find two academic articles for the assignment (Deadline: next Wednesday)").
 """
 
 
