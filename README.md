@@ -37,4 +37,6 @@ Structured text-to-insight analysis module built for the **UniMind** team projec
 4. **Run validation tests:**
    ```bash
    python test_samples.py
+   pip install pytest
+   python -m pytest -q test_ai_service.py
    ```
